@@ -1,0 +1,115 @@
+{
+  "title": "The sinking of the Titanic",
+  "slug": "the-sinking-of-the-titanic",
+  "genre": "history",
+  "runtime_seconds": 60,
+  "characters": [],
+  "research_checklist": [
+    "Find 3 independent sources for every key fact (date, place, number).",
+    "Write down where sources disagree - do not silently pick one.",
+    "Separate FACT (sourced), INFERENCE (your reading) and FICTION (invented for drama). Label each scene.",
+    "Check names, dates and numbers character by character before recording.",
+    "If a person is alive or recently deceased, double-check anything that could harm their reputation.",
+    "Keep the source list - it goes in the video description."
+  ],
+  "scenes": [
+    {
+      "scene": 1,
+      "beat": "Hook",
+      "start_seconds": 0,
+      "duration_seconds": 9,
+      "job": "Open on the strongest image or question. No intro, no logo.",
+      "visual": "Extreme close-up or the single most dramatic wide shot  [replace with your researched, specific shot]",
+      "voiceover": "[write 1-2 lines, ~18 words max]",
+      "dialogue": "",
+      "fact_or_fiction": "fact | inference | fiction  [pick one]",
+      "sources": []
+    },
+    {
+      "scene": 2,
+      "beat": "Setup",
+      "start_seconds": 9,
+      "duration_seconds": 7,
+      "job": "Who, where, when - in one breath. The audience must know the world before it breaks.",
+      "visual": "Establishing wide, then faces  [replace with your researched, specific shot]",
+      "voiceover": "[write 1-2 lines, ~14 words max]",
+      "dialogue": "",
+      "fact_or_fiction": "fact | inference | fiction  [pick one]",
+      "sources": []
+    },
+    {
+      "scene": 3,
+      "beat": "Inciting incident",
+      "start_seconds": 16,
+      "duration_seconds": 7,
+      "job": "The event that makes this story unavoidable.",
+      "visual": "The moment it happens, held a beat longer than comfortable  [replace with your researched, specific shot]",
+      "voiceover": "[write 1-2 lines, ~14 words max]",
+      "dialogue": "",
+      "fact_or_fiction": "fact | inference | fiction  [pick one]",
+      "sources": []
+    },
+    {
+      "scene": 4,
+      "beat": "Escalation",
+      "start_seconds": 23,
+      "duration_seconds": 7,
+      "job": "Each scene raises the cost. Nothing gets easier.",
+      "visual": "Closer framing, faster cuts, details that prove the stakes  [replace with your researched, specific shot]",
+      "voiceover": "[write 1-2 lines, ~14 words max]",
+      "dialogue": "",
+      "fact_or_fiction": "fact | inference | fiction  [pick one]",
+      "sources": []
+    },
+    {
+      "scene": 5,
+      "beat": "Midpoint turn",
+      "start_seconds": 30,
+      "duration_seconds": 7,
+      "job": "New information flips what the audience thought.",
+      "visual": "A reveal shot: a document, a face, a door opening  [replace with your researched, specific shot]",
+      "voiceover": "[write 1-2 lines, ~14 words max]",
+      "dialogue": "",
+      "fact_or_fiction": "fact | inference | fiction  [pick one]",
+      "sources": []
+    },
+    {
+      "scene": 6,
+      "beat": "Crisis",
+      "start_seconds": 37,
+      "duration_seconds": 7,
+      "job": "The worst point. The character (or the facts) seem beaten.",
+      "visual": "Stillness. Let silence and sound design carry it  [replace with your researched, specific shot]",
+      "voiceover": "[write 1-2 lines, ~14 words max]",
+      "dialogue": "",
+      "fact_or_fiction": "fact | inference | fiction  [pick one]",
+      "sources": []
+    },
+    {
+      "scene": 7,
+      "beat": "Climax",
+      "start_seconds": 44,
+      "duration_seconds": 9,
+      "job": "The decisive action or answer the whole script promised.",
+      "visual": "The biggest, clearest shot of the piece  [replace with your researched, specific shot]",
+      "voiceover": "[write 1-2 lines, ~18 words max]",
+      "dialogue": "",
+      "fact_or_fiction": "fact | inference | fiction  [pick one]",
+      "sources": []
+    },
+    {
+      "scene": 8,
+      "beat": "Resolution",
+      "start_seconds": 53,
+      "duration_seconds": 7,
+      "job": "What changed, and what it cost. End on an image, not a summary.",
+      "visual": "Mirror the opening shot, now with new meaning  [replace with your researched, specific shot]",
+      "voiceover": "[write 1-2 lines, ~14 words max]",
+      "dialogue": "",
+      "fact_or_fiction": "fact | inference | fiction  [pick one]",
+      "sources": []
+    }
+  ],
+  "sources": [],
+  "notes": "Generated scaffold by SceneWright. Every bracketed slot must be replaced with researched, checked material before recording."
+}
